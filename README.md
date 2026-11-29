@@ -3,44 +3,44 @@
 
 # 💜 RilouDev
 
-### Software Engineering Student | Aspiring Developer
+### Estudante de Engenharia de Software | Desenvolvedor em formação
 
-Building ideas into solutions, one line of code at a time.
+Transformando ideias em soluções, uma linha de código por vez.
 
 <br>
 
-<img src="https://img.shields.io/badge/Software%20Engineering-8B5CF6?style=for-the-badge&logo=googlescholar&logoColor=white" />
-<img src="https://img.shields.io/badge/Always%20Learning-5B21B6?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Engenharia%20de%20Software-8B5CF6?style=for-the-badge&logo=googlescholar&logoColor=white" />
+<img src="https://img.shields.io/badge/Sempre%20Aprendendo-5B21B6?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 Sobre mim
 
-Hello! I'm Rafael, a Software Engineering student passionate about technology, programming, and creative problem-solving.
+Olá! Eu sou o Rafael, estudante de Engenharia de Software e apaixonado por tecnologia, programação e inovação.
 
-I'm currently developing my skills in software development, UI/UX design, and web technologies.
+Atualmente, estou desenvolvendo minhas habilidades em desenvolvimento de software, criação de interfaces e experiência do usuário (UI/UX).
 
-I enjoy learning new tools, building personal projects, and exploring how technology can transform ideas into real solutions.
+Gosto de explorar novas tecnologias, desenvolver projetos pessoais e transformar conhecimentos em soluções práticas.
 
-- 🎓 Software Engineering student
-- 💻 Interested in Software Development and UI/UX
-- 🎨 Exploring interface design and prototyping
-- 🚀 Constantly learning and improving my skills
-- 🌎 Based in Brazil
+- 🎓 Graduando em Engenharia de Software.
+- 💻 Interesse em desenvolvimento de software e tecnologia.
+- 🎨 Estudando UI/UX Design e prototipação.
+- 🚀 Sempre buscando aprender e evoluir profissionalmente.
+- 🌎 Brasil.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-### Programming & Development
+### Desenvolvimento e programação
 
 <img src="https://skillicons.dev/icons?i=html,css,js,python,c" />
 
-### Design & Tools
+### Design e ferramentas
 
 <img src="https://skillicons.dev/icons?i=figma,vscode,git,github" />
 
@@ -48,20 +48,20 @@ I enjoy learning new tools, building personal projects, and exploring how techno
 
 ---
 
-## 📂 Featured Projects
+## 📂 Projetos em destaque
 
-🔹 **AquaGuard**  
-A personal project developed to explore programming and technology.
+### 🔹 AquaGuard
+Projeto pessoal desenvolvido para explorar conceitos de programação, tecnologia e sistemas embarcados.
 
-🔹 **Programming Projects**  
-Small applications and experiments created while studying software development.
+### 🔹 Projetos de programação
+Aplicações e experimentos desenvolvidos durante minha jornada de aprendizado em desenvolvimento de software.
 
-🔹 **UI/UX Studies**  
-Interface concepts, wireframes, prototypes, and design experiments.
+### 🔹 Estudos de UI/UX
+Criação de interfaces, wireframes, mapas de navegação e protótipos utilizando ferramentas de design.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Estatísticas do GitHub
 
 <div align="center">
 
@@ -75,7 +75,7 @@ Interface concepts, wireframes, prototypes, and design experiments.
 
 ---
 
-## 📫 Let's Connect!
+## 📫 Entre em contato
 
 <div align="center">
 
@@ -89,8 +89,8 @@ Interface concepts, wireframes, prototypes, and design experiments.
 
 <div align="center">
 
-### 💜 "Turning curiosity into code and ideas into reality."
+### 💜 "Transformando curiosidade em código e ideias em realidade."
 
-*Thanks for visiting my profile!*
+Obrigado por visitar meu perfil!
 
 </div>
